@@ -1,0 +1,125 @@
+/* Checkout Container */
+.checkout-container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Back Link */
+.btn-back {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #555;
+    transition: color 0.2s ease;
+}
+
+.btn-back:hover {
+    color: #2E7D32;
+}
+
+/* Cart Table */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+.cart-table th {
+    text-align: left;
+    padding: 14px 15px;
+    border-bottom: 2px solid #e5e5e5;
+    color: #2E7D32;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.cart-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+    vertical-align: middle;
+}
+
+/* Quantity Controls */
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.qty-btn {
+    background: #f2f2f2;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.qty-btn:hover {
+    background: #e0e0e0;
+}
+
+.qty-btn:active {
+    transform: scale(0.95);
+}
+
+/* Remove Button */
+.remove-btn {
+    color: #c62828;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.remove-btn:hover {
+    color: #a71d1d;
+    text-decoration: underline;
+}
+
+/* Total Section */
+.total-section {
+    text-align: right;
+    margin-top: 25px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Confirm Button */
+.btn-confirm {
+    background: linear-gradient(135deg, #2E7D32, #1b5e20);
+    color: #ffffff;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 25px;
+    width: 100%;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.btn-confirm:hover {
+    box-shadow: 0 8px 18px rgba(46, 125, 50, 0.3);
+}
+
+.btn-confirm:active {
+    transform: scale(0.98);
+}
